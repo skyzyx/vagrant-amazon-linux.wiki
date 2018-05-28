@@ -1,5 +1,5 @@
 # Building the Vagrant Box
 
-* [[ Prerequisites ]]
-* [[ Additional Prerequisites for VMware ]]
-* [[ Building Vagrant Boxes ]]
+1. [[ Prerequisites ]]
+1. [[ Additional Prerequisites for VMware ]]
+1. [[ Building Vagrant Boxes ]]
